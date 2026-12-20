@@ -1,0 +1,14 @@
+{
+  "name": "opspulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Incident and service-health tracking application",
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
